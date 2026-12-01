@@ -5,7 +5,7 @@ Format: 3.0 (native)
 Source: dev-meta
 Binary: dev-meta
 Architecture: all
-Version: 0.32
+Version: 0.33
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Standards-Version: 4.7.2
 Vcs-Browser: https://github.com/cccp-linux/dev-meta
@@ -14,16 +14,16 @@ Build-Depends: debhelper-compat (= 13), dh-vim-addon
 Package-List:
  dev-meta deb metapackages optional arch=all
 Checksums-Sha1:
- 10a9dca6ade0304281be08dc933b06abc870952d 18472 dev-meta_0.32.tar.xz
+ a1337e3bc591b9e6ec1e07cfdc33762e0afdd35e 19072 dev-meta_0.33.tar.xz
 Checksums-Sha256:
- 173d9d10bb6206307a63f8d1070977ce39d8cbbf22e93636d24ff78fb80249e4 18472 dev-meta_0.32.tar.xz
+ 3352ec2fa5f06c3eb56bbf9417dbd7d69f66cc28ab4f6ea76fd824bd27b223dc 19072 dev-meta_0.33.tar.xz
 Files:
- 742cb4c67de3170e0faf13c1c1480bbe 18472 dev-meta_0.32.tar.xz
+ d8b67997f0d90fea9bb8f1a4604960ef 19072 dev-meta_0.33.tar.xz
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQUJWiBPT4T/Q+/o6I6Vr9YT1rrJwUCauNYdgAKCRA6Vr9YT1rr
-JxvKAP9R3crLEVUdpVcBcVnbPYHVwF6BCTGvvQWaUo9FFkXCAgEAv6/67Eto81BT
-3oCVpw0uToXNmONOyujCR2Q9eFrPjgY=
-=OX9t
+iHUEARYKAB0WIQQUJWiBPT4T/Q+/o6I6Vr9YT1rrJwUCaw81NwAKCRA6Vr9YT1rr
+J7UeAP0fUkcIUaDQi7FvskYKX8nlw/zwBPhgcMyXSbRINspSqAEAhKJ4dN3j5Z1l
+1bbzcW6q4Hh2Z0MQT8v/Qiw/Vdnq+QM=
+=KTDH
 -----END PGP SIGNATURE-----
