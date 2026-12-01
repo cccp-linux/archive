@@ -36,19 +36,19 @@ Description: debchange (aka dch) script extracted from devscripts
 
 Package: dev-meta
 Architecture: all
-Version: 0.32
+Version: 0.33
 Priority: optional
 Section: metapackages
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
-Installed-Size: 46
+Installed-Size: 49
 Depends: neovim (>= 0.2.2-1~), arch-test, build-essential, cmake, debchange, decopy, dh-make, dpkg-dev, gdb, git, mmdebstrap, pristine-tar, sbuild
-Recommends: aprox, bison, clang, clangd, designer-qt6, eatmydata, flex, git-credential-oauth, libelf-dev, libncurses-dev, manpages-dev, manpages-posix, neovim-gitsigns, neovim-lspconfig, pkgconf, python3-pip, python3-pylsp, python3-pylsp-rope, qemu-user-binfmt, reportbug, uscan, vim-fugitive
-Filename: pool/dev/dev-meta/trixie/dev-meta_0.32_all.deb
-Size: 8452
-MD5sum: 467edca5f82b3ee7b8a38e7e368ada56
-SHA1: acb45e6b4807d0e2b4dd2da4965bc2c547d76245
-SHA256: d85b071bc9bdca129eaf2b668f17d0ed74cb90359c42ed792871c3ce8b296b93
-SHA512: 13649c40478d41a661c232d32b61f57f7c0fd5dc1e0e102f338064f7e301619eca7518e12b66ea25085d221ad4a46579c8afccb6cf3358ecb78c17ad2af7f1f4
+Recommends: aprox, bison, clang, clangd, designer-qt6, dput-ng, eatmydata, flex, git-credential-oauth, libelf-dev, libncurses-dev, manpages-dev, manpages-posix, neovim-gitsigns, neovim-lspconfig, neovim-treesitter, pkgconf, python3-pip, python3-pylsp, python3-pylsp-rope, qemu-user-binfmt, reportbug, tree-sitter-asm-src, tree-sitter-bash-src, tree-sitter-c-src, tree-sitter-cli, tree-sitter-cpp-src, tree-sitter-go-src, tree-sitter-ini-src, tree-sitter-json-src, tree-sitter-lua-src, tree-sitter-markdown-inline-src, tree-sitter-markdown-src, tree-sitter-php-src, tree-sitter-query-src, tree-sitter-rust-orchard-src, tree-sitter-vim-src, tree-sitter-vimdoc-src, tree-sitter-yaml-src, uscan, vim-fugitive
+Filename: pool/dev/dev-meta/trixie/dev-meta_0.33_all.deb
+Size: 9132
+MD5sum: 83817597e71bbb737e142a1bbf8d215d
+SHA1: 517334c9333f0aa49a6768053e719dfcbc877115
+SHA256: d284b78430b29effffdbfb3963047ebc609a989365c92ebd4c2cdf56c9bd309d
+SHA512: 3744a31ea4f4fe00ce951c631b3b4d2891e23fe3d67890285dbfe2489eb71070ca45fc04af04712d626fc56cef3984ce560af7569ac743d6f2c4fb59e25ab6be
 Description: Development meta-package
  Add the following to your .config/nvim/init.lua:
  * require("dev")
