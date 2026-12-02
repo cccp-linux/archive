@@ -12,16 +12,16 @@ Build-Depends: debhelper-compat (= 13)
 Package-List:
  kde-meta deb metapackages optional arch=all
 Checksums-Sha1:
- d91b0edcfa250c3ed236c8c25ad31289357421d1 13312 kde-meta_0.9.tar.xz
+ 18a6c037517ba32e8f921baaebaa5f791a3fa5d8 13328 kde-meta_0.9.tar.xz
 Checksums-Sha256:
- c0fb14adf9ab2377af97b9948ae5f29f536595806b1da0acf73c93714f6f8195 13312 kde-meta_0.9.tar.xz
+ b6d643004f63763624ca1f984d5768615a118b855f1bcacce04c4d8e7ff20d29 13328 kde-meta_0.9.tar.xz
 Files:
- 4d18066048fedc86ebf70ef555108413 13312 kde-meta_0.9.tar.xz
+ af1f01f593ffea493aa44462c4e2f053 13328 kde-meta_0.9.tar.xz
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQUJWiBPT4T/Q+/o6I6Vr9YT1rrJwUCaw+F+QAKCRA6Vr9YT1rr
-JxVnAP9xhzXADR1F/V14FGR1wrBFFE4FNw7Jakrar/bbCPXgDwEAgSOUSjdmhTY2
-932TyTigSacUD56UIhhE0cPrDDvolAw=
-=+Zd0
+iHUEARYKAB0WIQQUJWiBPT4T/Q+/o6I6Vr9YT1rrJwUCaxBcEwAKCRA6Vr9YT1rr
+J/qnAQCFi3ebER+9Y2j8J29hqrbo3YSzst09uqvAh3YYQu2mSQD9E1CP3MBvZU/K
+O6in7qBejZRaHnMcRwNkmhTUG7qIKwI=
+=bu9p
 -----END PGP SIGNATURE-----
