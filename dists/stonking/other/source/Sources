@@ -2,7 +2,7 @@ Package: kde-meta
 Format: 3.0 (native)
 Binary: kde-meta
 Architecture: all
-Version: 0.9
+Version: 0.10
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Standards-Version: 4.7.4
 Build-Depends: debhelper-compat (= 13)
@@ -10,17 +10,17 @@ Directory: pool/other/kde-meta
 Package-List:
  kde-meta deb metapackages optional arch=all
 Files:
- 2dcf97069479e6f1a63340cadaffccf2 804 kde-meta_0.9.dsc
- af1f01f593ffea493aa44462c4e2f053 13328 kde-meta_0.9.tar.xz
+ 17e25da2bb569392d5ee74778d968d36 808 kde-meta_0.10.dsc
+ 2d7cc9a78398182a7a2c1015ce46c9cc 13364 kde-meta_0.10.tar.xz
 Checksums-Sha1:
- 398f635cb6874e447b29859b267e08717381c38c 804 kde-meta_0.9.dsc
- 18a6c037517ba32e8f921baaebaa5f791a3fa5d8 13328 kde-meta_0.9.tar.xz
+ 123443656067730c88bde54faf8eb883f07b35bb 808 kde-meta_0.10.dsc
+ 84edf414b472fbbaa371e6b6eda70fe946fa2c47 13364 kde-meta_0.10.tar.xz
 Checksums-Sha256:
- 29ddb57c5b2948a45d47595f3851490daf0f32f025ef0a3c3e1a6b20f93232ea 804 kde-meta_0.9.dsc
- b6d643004f63763624ca1f984d5768615a118b855f1bcacce04c4d8e7ff20d29 13328 kde-meta_0.9.tar.xz
+ 820a05b4e3f5a9636d9fe7efe444a61f61639aeaac08b5f6a69686e05eaa2ef9 808 kde-meta_0.10.dsc
+ 1ad88fd82db666a5d7d1e1f11a3bffa8af221bd1ac1b600a76455798f63e3164 13364 kde-meta_0.10.tar.xz
 Checksums-Sha512:
- acb28adc421b1bf3ce6adfaa6320aaa65413440f773e3d6a0426fe881b68558eaffe7557108888c5998dfe6b3bcc69e2439aebb0c78d72f36b124374e5e82472 804 kde-meta_0.9.dsc
- bcf0616ea0270db2f755c721c664a19e383c7ad2b589bf91934c8117396d2c21dbf45db956079486fb67bb65723e507a00b407cf1e4a508fa99f122c284d7084 13328 kde-meta_0.9.tar.xz
+ 63b40c12bcdfac6249a4be28ce9dbe468223175c9991b8bf503aeef16926b6e63efec84d725e4020b3964a8d534b08c7e9ede8c21d8197de624cf77cf50d2832 808 kde-meta_0.10.dsc
+ b35e6998188d459c82731de396d0c8f287c22163709dc6e846fbfd3cf91f98ac938fa2ba85be259a4e6b04cb47adde4986b056ff37467ffc4b7df3ed6a75b6fe 13364 kde-meta_0.10.tar.xz
 
 Package: neovim-telescope-fzf-native
 Format: 3.0 (quilt)
