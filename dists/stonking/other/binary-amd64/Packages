@@ -6,13 +6,13 @@ Section: metapackages
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 14
 Depends: plasma-desktop, plasma-workspace
-Recommends: bluedevil, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-freefont-otf, fonts-hack, fonts-liberation, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, rtkit, systemsettings, xdg-utils
+Recommends: bluedevil, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-freefont-otf, fonts-hack, fonts-liberation, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, powerdevil, power-profiles-daemon, rtkit, systemsettings, wpasupplicant, xdg-utils
 Filename: pool/other/kde-meta/stonking/kde-meta_0.9_all.deb
-Size: 2352
-MD5sum: a5b41e4001f5120690a53c2e4f8adc43
-SHA1: 95c5d341ad1b2f5c90b2df51da9784b9267e6c23
-SHA256: ef9a1b02d22bd2359baa5fd0ecc0fd354e862c1fd69bb277330782bf63bc246d
-SHA512: fe2fa42366de3b8dad82c5b0fb1720a8465b44788f4d8452ac06602f8cc416e06f4cd7ac73f1e61b72f35029dd7fcb9cb92ee5232082868962f512b246c2ca7c
+Size: 2380
+MD5sum: f2242ae6013ab08fd4fff07e760e370d
+SHA1: 41812f5218acbe864876bfeeaffb31303c11637e
+SHA256: f665116319e3f678630ccf56892e4ee16102f46ff07c839f8f6b64e175f69734
+SHA512: c0115d85bc04f598114a9b442a8bff739a08e484c3914eae7dabc72743576ac916a55cec33b809968e0c293526b45c60c763250a865052b6a4d18a5e43ede989
 Description: KDE meta-package
 
 Package: neovim-telescope-fzf-native
