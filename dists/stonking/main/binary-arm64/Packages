@@ -22,38 +22,38 @@ Description: Performant, batteries-included completion plugin for neovim
 
 Package: cccp-boot-meta
 Architecture: arm64
-Version: 1.5
+Version: 1.6
 Priority: optional
 Section: metapackages
 Source: cccp-meta
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 15
 Depends: initramfs-tools, linux-headers-generic, linux-image-generic, systemd-boot, zstd
-Recommends: amd64-microcode, firmware-intel-graphics, firmware-intel-misc, firmware-iwlwifi, firmware-linux, firmware-mediatek, firmware-nvidia-graphics, firmware-realtek, intel-microcode, shim-signed, systemd-boot-efi-arm64-signed, wireless-regdb
-Filename: pool/main/cccp-meta/stonking/cccp-boot-meta_1.5_arm64.deb
-Size: 3980
-MD5sum: 4f09ea2fdbdd6c4fdfb6e96b8f7072ed
-SHA1: 15b4c5bec1a1328f8e9b4c78466b4829462f0846
-SHA256: 5f6f1b1368550dae9b85fc5df422ed03d7bd87b779f59930dc827cad6d028998
-SHA512: 896c2264ead834f9007bd765cdb7ef5b485b286759d817395814e987a75836ded930544fd948d15e46b8d207ee579d9aa691313f88f21c92129e67c846bb01c3
+Recommends: amd64-microcode, firmware-intel-graphics, firmware-intel-misc, firmware-iwlwifi, firmware-linux, firmware-mediatek, firmware-nvidia-graphics, firmware-realtek, intel-microcode, shim-signed, systemd-boot-efi-signed, wireless-regdb
+Filename: pool/main/cccp-meta/stonking/cccp-boot-meta_1.6_arm64.deb
+Size: 4042
+MD5sum: 339082544ee50d95fa85e39362ce4852
+SHA1: fe1494ed42f21cbc75cd372d43c45932db1890f9
+SHA256: 8925cbaefe19e5400be5bdc5ccfd6a231546ef2ab46ac422c09d947be398fd8a
+SHA512: 9387cca1edf2ca2115a24b87715398aca5320ccaba733b8632c1013b8d004b4cd9f5b1ab5c2111cfc95e034bfebb614aebc1e2e5d75673ad394c0009bcc2122c
 Description: Kernel and boot packages
 
 Package: cccp-standard-meta
 Architecture: all
-Version: 1.5
+Version: 1.6
 Priority: optional
 Section: metapackages
 Source: cccp-meta
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 77
 Depends: adduser, apt, awk, btrfs-progs, console-setup, debconf, debian-archive-keyring, distro-info, dmidecode, dosfstools, e2fsprogs, eject, ethtool, file, gdisk, hdparm, info, iproute2, iputils-ping, kbd, kmod, kpartx, less, libpam-systemd, locales, login, logrotate, lsof, mount, parted, passwd, pciutils, procps, sensible-utils, sudo, systemd, systemd-sysv, time, tzdata, ubuntu-keyring, udev, usbutils, vim-tiny
-Recommends: 7zip, acl, archivemount, attr, bash-completion, bind9-dnsutils, btop, busybox-static, bzip2, command-not-found, cpio, exfatprogs, fscrypt, fzf, genisoimage, highlight, htop, hxtools, iputils-tracepath, lf, libfile-mimeinfo-perl, libpam-mount, libpam-mount-bin, lshw, man-db, manpages, mtr-tiny, net-tools, netbase, netcat-openbsd, netplan.io, nftables, nmap, ntfs-3g, numactl, openssh-client, openssh-server, psmisc, pycal, python3, qalc, rename, ripgrep, rsync, sdparm, socat, strace, sysstat, systemd-resolved, systemd-timesyncd, telnet, trace-cmd, udftools, ufw, unzip, uuid-runtime, wget, whiptail, xz-utils, zip
-Filename: pool/main/cccp-meta/stonking/cccp-standard-meta_1.5_all.deb
-Size: 16042
-MD5sum: abcb850c65818472c6260673846f7df3
-SHA1: 283d32d6db49661edd3287847cef8744265ec8fd
-SHA256: 08b5044aa41de3d4ce49a5f4b0e51ae40e3c4336b28f06462c2bb70f0ff669d9
-SHA512: 7541b256bbfc54f372e2195ce8a88f1a5e63d6831a6d292238ae053348370ef3910c1cf80ba581b5137f586e27725f9311da6ac9ad103c3bf7972026460a240d
+Recommends: 7zip, acl, archivemount, attr, bash-completion, bind9-dnsutils, btop, busybox-static, bzip2, command-not-found, cpio, exfatprogs, fscrypt, fzf, genisoimage, highlight, htop, hxtools, iputils-tracepath, lf, libfile-mimeinfo-perl, libpam-mount, libpam-mount-bin, lshw, man-db, manpages, mtr-tiny, net-tools, netbase, netcat-openbsd, nftables, nmap, ntfs-3g, numactl, openssh-client, openssh-server, psmisc, pycal, python3, qalc, rename, ripgrep, rsync, sdparm, socat, strace, sysstat, systemd-resolved, systemd-timesyncd, telnet, trace-cmd, udftools, ufw, unzip, uuid-runtime, wget, whiptail, xz-utils, zip
+Filename: pool/main/cccp-meta/stonking/cccp-standard-meta_1.6_all.deb
+Size: 16082
+MD5sum: e4c94ae8f5b98d7546ac6ba8141b4aa1
+SHA1: 5c9ec64385ebdfc30be5847fc40249c3ca1100b8
+SHA256: c85ba20c222e6d65a4aa0addf758d3f48ef6a0ec6e0659a52bb446690248946d
+SHA512: c49970cfe9090e5f384b696dadb2fd99f2bf27dde04c46339b0f0268861231810424d8f7b535df17a9d934efd7133984c4abafde52eaa7ee3fdbf74f401460bf
 Description: Standard set of CCCP Linux packages
  Copy the following into your home dir:
  * /etc/skel/.bashrc
