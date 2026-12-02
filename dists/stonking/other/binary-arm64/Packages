@@ -1,18 +1,18 @@
 Package: kde-meta
 Architecture: all
-Version: 0.8
+Version: 0.9
 Priority: optional
 Section: metapackages
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 14
 Depends: plasma-desktop, plasma-workspace
 Recommends: bluedevil, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-freefont-otf, fonts-hack, fonts-liberation, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, rtkit, systemsettings, xdg-utils
-Filename: pool/other/kde-meta/stonking/kde-meta_0.8_all.deb
-Size: 2312
-MD5sum: ba79fcf4fb520c03fa8350683471a991
-SHA1: 86bdf930e43b42219f681ddff19c37f4ce03ef78
-SHA256: e75599e38f81c32a73073b9979ba076a6c059536e8eabbbc72df3fefba480395
-SHA512: b841ec9f8bbdfe58d2f5b95c70cbe5b8b2cd498044ca74b20d3a327aa5d4dd9d2ed9eea8c813c51e08fdacc0e3525e23e9b27c7ab6c81cdcd35f08b68f63b91c
+Filename: pool/other/kde-meta/stonking/kde-meta_0.9_all.deb
+Size: 2352
+MD5sum: a5b41e4001f5120690a53c2e4f8adc43
+SHA1: 95c5d341ad1b2f5c90b2df51da9784b9267e6c23
+SHA256: ef9a1b02d22bd2359baa5fd0ecc0fd354e862c1fd69bb277330782bf63bc246d
+SHA512: fe2fa42366de3b8dad82c5b0fb1720a8465b44788f4d8452ac06602f8cc416e06f4cd7ac73f1e61b72f35029dd7fcb9cb92ee5232082868962f512b246c2ca7c
 Description: KDE meta-package
 
 Package: neovim-telescope-fzf-native
