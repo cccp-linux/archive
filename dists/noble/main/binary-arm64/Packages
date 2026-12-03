@@ -334,6 +334,22 @@ SHA256: afc20a1d662088f1b03270035fa059923d2a3df66f98cc8a949bb2f6ad8d24fc
 SHA512: 76b0c75871363b0c63888c743ea103f21fbdafb645ceb59161cc71332076ffb1d2f12d8b97c3a425afeb83d7bbfec868d447b4de9a42af9835f81eef5968c901
 Description: Terminal meta-package
 
+Package: term-meta
+Architecture: all
+Version: 0.34
+Priority: optional
+Section: metapackages
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Installed-Size: 32
+Depends: cage, fonts-courier-nerd | fonts-courier, fonts-courier-nerd | fonts-symbols-nerd, fonts-ibm-plex, foot (>= 1.27.0.1), foot-themes, tmux, wl-clipboard, wlr-randr
+Filename: pool/main/term-meta/noble/term-meta_0.34_all.deb
+Size: 5602
+MD5sum: b501f426f146f348a86bc84ea06e3c9c
+SHA1: 70cbfd79802e90e461626d760cc7bf69e2c59b87
+SHA256: 85c96e11448608b4e4b537460b7b0cd13c65cc17dd5ae881ed822347745ec68a
+SHA512: 239a2223a90d08db9ae679375ec88eeaa5f6b507e6761c0bbe09f6e7884af95bfdcbb5d163175c76720f9f0eab93eb174f6baaf45afd465bfc92342c88e45530
+Description: Terminal meta-package
+
 Package: virt-meta
 Architecture: all
 Version: 0.7

@@ -454,6 +454,22 @@ SHA256: 5399b54af5851e50731de6455b4eeb64dcb075823a17a747138bdec87f1012b8
 SHA512: 8b1d528df4c6e3994b1c04b8a32882f1ea89a956793c262dc42111bd9f08f56f2773c4aa4f061917f4e1d421cd4e49de6962adea3ffa12b4d118f319fd23916d
 Description: Terminal meta-package
 
+Package: term-meta
+Architecture: all
+Version: 0.34
+Priority: optional
+Section: metapackages
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Installed-Size: 32
+Depends: cage, fonts-courier-nerd | fonts-courier, fonts-courier-nerd | fonts-symbols-nerd, fonts-ibm-plex, foot (>= 1.27.0.1), foot-themes, tmux, wl-clipboard, wlr-randr
+Filename: pool/main/term-meta/trixie/term-meta_0.34_all.deb
+Size: 5580
+MD5sum: c7cbe83991cb2c86dfd1b99a8d68dd87
+SHA1: 828217153492af71a91d875872570f6f7fb53697
+SHA256: 489c74e0d45575a2972c675c42cbc3451406b8ded6eb1ae46658a8414265c9c7
+SHA512: aa1b770bbc6748cb21c054437b529460ae5dd394d691fd8bef8e61be059a911e71684c6ac7eec0ed4cb478b0ca72195eaf568a3a069c6f3609c3338715adef03
+Description: Terminal meta-package
+
 Package: virt-meta
 Architecture: all
 Version: 0.7
