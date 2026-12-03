@@ -17,19 +17,19 @@ Description: KDE meta-package
 
 Package: kde-meta
 Architecture: all
-Version: 0.12
+Version: 0.13
 Priority: optional
 Section: metapackages
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 14
 Depends: plasma-desktop, plasma-workspace
-Recommends: bluedevil, breeze-gtk-theme, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-font-awesome, fonts-freefont-otf, fonts-hack, fonts-jetbrains-mono, fonts-liberation, fonts-linuxlibertine, fonts-lmodern, fonts-noto-color-emoji, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kde-config-gtk-style, kde-config-screenlocker, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, power-profiles-daemon, powerdevil, quickjs, rtkit, systemsettings, upower, wpasupplicant, xdg-utils, yt-dlp
-Filename: pool/other/kde-meta/sid/kde-meta_0.12_all.deb
-Size: 2720
-MD5sum: b8e4b8c18e7fce26bbb49e382adf9a85
-SHA1: a8949377fdf9d273d3a9511e190a6c666fa1fdbb
-SHA256: 0ed9d59d6d2dc4326af4371c9f8da657eed49b0a9e70de9de87924ecd48e8794
-SHA512: fe2f5a3c124a1c049d57901bc1358193b244858353aa941be10baf103bc0c99addad7644aa3a70a19ed23e69329f7d96c435d2c688e52d339a9c18d78eea9a99
+Recommends: bluedevil, breeze-gtk-theme, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-font-awesome, fonts-freefont-otf, fonts-hack, fonts-jetbrains-mono, fonts-liberation, fonts-linuxlibertine, fonts-lmodern, fonts-noto-color-emoji, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kde-config-gtk-style, kde-config-screenlocker, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, network-manager, network-manager-tui, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, power-profiles-daemon, powerdevil, quickjs, rtkit, systemsettings, upower, wpasupplicant, xdg-desktop-portal-kde, xdg-utils, yt-dlp
+Filename: pool/other/kde-meta/sid/kde-meta_0.13_all.deb
+Size: 2768
+MD5sum: 1fc7bd6e965e499fb8ffeb24a8733947
+SHA1: 599942a62c862193548409877ffda7cf056ce1af
+SHA256: e1d74837e439c91dc606c9ffa34499d4929ca13619d3f69222a691c4dd211c66
+SHA512: 8275afa292443b93e9eb76fd892f9b646bee86228032ea4b3741f04637a93bfee25938a0f78c112da71158e9381af805dbc00696f080c25d4e6f68be5ee3cc8d
 Description: KDE meta-package
 
 Package: neovim-telescope-fzf-native
