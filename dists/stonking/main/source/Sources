@@ -33,7 +33,7 @@ Package: cccp-meta
 Format: 3.0 (native)
 Binary: cccp-standard-meta, cccp-boot-meta
 Architecture: any all
-Version: 1.7
+Version: 1.8
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Standards-Version: 4.6.2
 Build-Depends: debhelper-compat (= 13)
@@ -44,17 +44,17 @@ Package-List:
  cccp-boot-meta deb metapackages optional arch=any
  cccp-standard-meta deb metapackages optional arch=all
 Files:
- 6439ac9773f8f65d4cf060cb45d45a6c 1005 cccp-meta_1.7.dsc
- f5b899b54c39f4b67f519b485f22a7ba 25448 cccp-meta_1.7.tar.xz
+ 78b7ac5b7fa9f76f48c7196e11fdcc50 1005 cccp-meta_1.8.dsc
+ 4bd672c62f7098bb1df15bb38637fade 25520 cccp-meta_1.8.tar.xz
 Checksums-Sha1:
- 084b0628883ed7074f053e665941c23ccd3383ed 1005 cccp-meta_1.7.dsc
- 08168ecc7d18b8ccf28ce669ab5aeb7e6d4d1ca4 25448 cccp-meta_1.7.tar.xz
+ caa3aa7976408373ea36af43c794ec122262882d 1005 cccp-meta_1.8.dsc
+ 9a54b0a1439d4dfe69cb49c4b71fd283915e797d 25520 cccp-meta_1.8.tar.xz
 Checksums-Sha256:
- 0db17c7b225c9cddef3791208f4fa1a131c1f6c50e6a4298c1532fa89ddf31d0 1005 cccp-meta_1.7.dsc
- 5af9c338bd125c9c6ce4a80da8b6bf4a1d58cbe420ac09a4c37f45585450b9be 25448 cccp-meta_1.7.tar.xz
+ d8de729894b30ba1d41091489f03cec803bf93f74cca3fb964fe18f823967a5e 1005 cccp-meta_1.8.dsc
+ 9868353b9b012e7c0d580c169a695cc8a263c40664fef382034e61a0cc3e08fd 25520 cccp-meta_1.8.tar.xz
 Checksums-Sha512:
- e76d6d7c83a001d0f4bd7b5a31d869f57ea2debe616d2274674d63cc51f084ad8cd7b06715ba48141fa55ca8c9a3368610649046152ec0a9a87825894de8c856 1005 cccp-meta_1.7.dsc
- 777df150ecda027139144c64b9ef60a163c6602955ece4fb87db6e077663820677d032cfd878b9a1e80a5a15e9bbc889c013cf4516bed51a4b3279c89606d8ab 25448 cccp-meta_1.7.tar.xz
+ 0f0c39c3562b4e2481547686324267f8e25d7f0301c54d407c4d69b0449ff775cb850e6e077a5bb89e5ec77dee6cf835214ae99ad0e69b8b8daeaf61ecd5f0d0 1005 cccp-meta_1.8.dsc
+ fac64cc80553bdd5e86045edc2eebbf43f59d9ebcc99187290dbba98a0e87a157e9de40eaae72773f75acfcb99a881e81e83e7023ab89a6013a64799afd1e7b8 25520 cccp-meta_1.8.tar.xz
 
 Package: font-bitstream-type1
 Format: 3.0 (quilt)
@@ -502,7 +502,7 @@ Package: term-meta
 Format: 3.0 (native)
 Binary: term-meta
 Architecture: all
-Version: 0.33
+Version: 0.34
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Standards-Version: 4.6.2
 Build-Depends: debhelper-compat (= 13)
@@ -512,17 +512,17 @@ Directory: pool/main/term-meta
 Package-List:
  term-meta deb metapackages optional arch=all
 Files:
- e9f5eeb4734fff315dfe6f8dc3533bdb 920 term-meta_0.33.dsc
- f5b77fa66398721e1b9112e5f2f18493 15984 term-meta_0.33.tar.xz
+ d05a140f6f5ec36b7c7d1bda026bbfc7 920 term-meta_0.34.dsc
+ 44b5683cafad272413270288b84a694f 15992 term-meta_0.34.tar.xz
 Checksums-Sha1:
- 317663fbdfafff7df8917e35430cd386012ff51b 920 term-meta_0.33.dsc
- 0ef1facfb0f4a17fc18ae86c2d9ca23b3e407bec 15984 term-meta_0.33.tar.xz
+ aadcdc6a8a8795a72d3312c62fb99ff838d6361b 920 term-meta_0.34.dsc
+ 26a0b4280d83339cfdb5af314ba58d2e7470ba5b 15992 term-meta_0.34.tar.xz
 Checksums-Sha256:
- c87501d8e79ba1a5fcf19e193686f930f54e5dbf1db1d3509b7b60d631c965ed 920 term-meta_0.33.dsc
- 8f3cb874488657d8cfd149398607eee778fe39feb11214f19577f911c8c8ce16 15984 term-meta_0.33.tar.xz
+ 3d7e52fd24763a5054c5df724edf62978dc7b8042ca2926c2a441db3524b3e31 920 term-meta_0.34.dsc
+ c4863e6941d316597af4d0cf8858c395c9712596b8436d2853b7d279dd932088 15992 term-meta_0.34.tar.xz
 Checksums-Sha512:
- fa06d17c4089f27f88ae02d661b07fccbe2d3c733ed936316f31a85a25e552304c2b19a93c4fa269003d4924c1176cf5b541eacfc977fa8a74c223d83c814be8 920 term-meta_0.33.dsc
- 640a5ad9521404f7ef00ac7e83c8deb791f38ff227374b428e7a6992105bfc5d8d65417185e51606e35c261a18327fdfc2b2a82636ea2ba482ff0cffcdae8aa3 15984 term-meta_0.33.tar.xz
+ a4f7fa528050cb6374cf541bade54e0fedd4c13d7b382b4b15d6914ba90dac6a7b42122b3939ed43e7ef017a29cc6727c2f55aaea1503df9505f50494999cae2 920 term-meta_0.34.dsc
+ 90d5a4c2a9f40766869948e152ae96af420f40fa14881e8437581cab65fab31adec0f10e344b7e80d2670a41660d0b4fb52fbbd50d3607f274e9afc90fd7f227 15992 term-meta_0.34.tar.xz
 
 Package: virt-meta
 Format: 3.0 (native)

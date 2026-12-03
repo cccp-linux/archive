@@ -22,7 +22,7 @@ Description: Performant, batteries-included completion plugin for neovim
 
 Package: cccp-boot-meta
 Architecture: amd64
-Version: 1.7
+Version: 1.8
 Priority: optional
 Section: metapackages
 Source: cccp-meta
@@ -30,17 +30,17 @@ Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 15
 Depends: initramfs-tools, linux-headers-generic, linux-image-generic, systemd-boot, zstd
 Recommends: amd64-microcode, firmware-intel-graphics, firmware-intel-misc, firmware-iwlwifi, firmware-linux, firmware-mediatek, firmware-nvidia-graphics, firmware-realtek, fwupd, fwupd-signed, intel-microcode, shim-signed, systemd-boot-efi-signed, wireless-regdb
-Filename: pool/main/cccp-meta/trixie/cccp-boot-meta_1.7_amd64.deb
-Size: 4156
-MD5sum: f55951e03efaaae2c2833ab46f52650c
-SHA1: 42cb794a98640ff4163a47ae253ec0d0f667ca6c
-SHA256: 57b48396c37526fad7434a93f2306530d7c034251d2b3c21329d84040be4e83a
-SHA512: 5f67420c445f8329decd0f6c2da006524ecfa79f1becd68bf5a34c35c81bfdd7d2ef1726fb1fedc63850a652b53bd5e39eb255c51838035fe6a49a967a181de2
+Filename: pool/main/cccp-meta/trixie/cccp-boot-meta_1.8_amd64.deb
+Size: 4192
+MD5sum: 94a6a408c9abd4902b619e0495598dc8
+SHA1: 103f9907286021f3bf5d4169eada636d477bd2c9
+SHA256: fdec02dc17b20f2b7e78ae9d86bd491e7e21a769d40f0c5b30515353db48020e
+SHA512: 5b97a388384cb47a88e93bc89863fab48b2ed1043a877e9914833bc2c2ff79ad969ef602b683a62a786b283520c66650ba1ee2a7f2ba3251b03a9ee09eda350b
 Description: Kernel and boot packages
 
 Package: cccp-standard-meta
 Architecture: all
-Version: 1.7
+Version: 1.8
 Priority: optional
 Section: metapackages
 Source: cccp-meta
@@ -48,12 +48,12 @@ Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 77
 Depends: adduser, apt, awk, btrfs-progs, console-setup, debconf, debian-archive-keyring, distro-info, dmidecode, dosfstools, e2fsprogs, eject, ethtool, file, gdisk, hdparm, info, iproute2, iputils-ping, kbd, kmod, kpartx, less, libpam-systemd, locales, login, logrotate, lsof, mount, parted, passwd, pciutils, procps, sensible-utils, sudo, systemd, systemd-sysv, time, tzdata, ubuntu-keyring, udev, usbutils, vim-tiny
 Recommends: 7zip, acl, archivemount, attr, bash-completion, bind9-dnsutils, btop, busybox-static, bzip2, command-not-found, cpio, exfatprogs, fscrypt, fzf, genisoimage, highlight, htop, hxtools, iputils-tracepath, lf, libfile-mimeinfo-perl, libpam-mount, libpam-mount-bin, lshw, man-db, manpages, mtr-tiny, net-tools, netbase, netcat-openbsd, nftables, nmap, ntfs-3g, numactl, openssh-client, openssh-server, psmisc, pycal, python3, qalc, rename, ripgrep, rsync, sdparm, socat, strace, sysstat, systemd-resolved, systemd-timesyncd, telnet, trace-cmd, udftools, ufw, unzip, uuid-runtime, wget, whiptail, xz-utils, zip
-Filename: pool/main/cccp-meta/trixie/cccp-standard-meta_1.7_all.deb
-Size: 15188
-MD5sum: 3ec1418f2a4bee411d062b1c95ae051f
-SHA1: fcb5b787f1591918a8f3299e34b286e9e6de86a2
-SHA256: 793716afc76fe770e27de56913c9a0dbcfb1bf70b0130ff5881f4dd7bfffe698
-SHA512: 5a4d93c53174db31d88979127f26582852b070e80b5777a746137a70cdc99d095f92a72786bcf9df283df21d82e98af2fe9310828e501e231aed76e8d011ba50
+Filename: pool/main/cccp-meta/trixie/cccp-standard-meta_1.8_all.deb
+Size: 15212
+MD5sum: 50faeb000cd357998d2275de10432c2a
+SHA1: b6cfcaceb94aa533aaf145c688ce0f609cb645be
+SHA256: 93f1ecd53077e2009434a322c62b49ce6beab47039b57047fe428f207800932a
+SHA512: 88f75d963ff1f639eb38fd9905424a84493944e7946cc460056b669420116ae7e4306b552d94984b5c515739c026c543cc76b080b5a4a17886609a2c6010ef9b
 Description: Standard set of CCCP Linux packages
  Copy the following into your home dir:
  * /etc/skel/.bashrc
