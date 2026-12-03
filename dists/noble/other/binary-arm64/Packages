@@ -14,6 +14,22 @@ SHA256: 298ba1e4eec30932294e8e003225685fcc8dc72f49fb8b86e9c0302b23b7d7ed
 SHA512: 5eecd4c7c5df91c652a6acd388400c2568fc0d312914bbd225946d8dbb7958aa74b32b6bc854ab78d2727ce421c06c2020c758f979abaf86a0c8094d9a4d3da1
 Description: KDE meta-package
 
+Package: kde-meta
+Architecture: all
+Version: 0.11
+Section: metapackages
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Installed-Size: 14
+Depends: plasma-desktop, plasma-workspace
+Recommends: bluedevil, breeze-gtk-theme, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-freefont-otf, fonts-hack, fonts-liberation, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kde-config-gtk-style, kde-config-screenlocker, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, power-profiles-daemon, powerdevil, rtkit, systemsettings, upower, wpasupplicant, xdg-utils
+Filename: pool/other/kde-meta/noble/kde-meta_0.11_all.deb
+Size: 2506
+MD5sum: 2c3a8e64c046932f660a71b9569ec0ee
+SHA1: 7b23276d9a66771613064704ae2b064b3facbba9
+SHA256: ef8b0d7174fcd1b962879cd8416af704aabae287253a246b619d3ed565dd01c8
+SHA512: a05b91c49096ce5c3cc0c0859c247e4df76b93c438df5fa9328ec374c507cd1b78afcf45e33eab59ddacde342222aa21c1077e279a9659e16633030fb07d063c
+Description: KDE meta-package
+
 Package: neovim-telescope-fzf-native
 Architecture: arm64
 Version: 0~git20260506.b25b749-1~0cccp1

@@ -15,6 +15,23 @@ SHA256: ae85aeb98589bcb68d741207ce72bb24184007f3ce741a46ed51ce0959e74897
 SHA512: da604f3142466d166f8761f399e5f304fc400552b9c76f786617285b3a15f39ea507dc8f7648c4978a9d9b7280b7850a59571476220e1fc1eeca642deccafe2d
 Description: KDE meta-package
 
+Package: kde-meta
+Architecture: all
+Version: 0.11
+Priority: optional
+Section: metapackages
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Installed-Size: 14
+Depends: plasma-desktop, plasma-workspace
+Recommends: bluedevil, breeze-gtk-theme, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-freefont-otf, fonts-hack, fonts-liberation, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kde-config-gtk-style, kde-config-screenlocker, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, power-profiles-daemon, powerdevil, rtkit, systemsettings, upower, wpasupplicant, xdg-utils
+Filename: pool/other/kde-meta/stonking/kde-meta_0.11_all.deb
+Size: 2520
+MD5sum: 540a4b9d9108d965e2f0dc589e2cb94d
+SHA1: b7d989fe94b97014960c9e1490be7282de023dca
+SHA256: e7475263871a700160674753ca46f88db26000ef1a5ea6ed7dba5475b0d46961
+SHA512: d4252c26261f878d7b1050fe555369e4c6e74a04018d8f50360e77959b0882e7d2eeb9adb0564dc62975e459185208dd02a4e2a64057eac66ab0417818cf511a
+Description: KDE meta-package
+
 Package: neovim-telescope-fzf-native
 Architecture: amd64
 Version: 0~git20260506.b25b749-1~0cccp1

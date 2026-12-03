@@ -15,6 +15,23 @@ SHA256: 8d2742399314bf69845fc0355e4464c8e96fabdf95702f647faf0e3ca5af0d4f
 SHA512: 4aaa72682a8b874067cbd75ccd17b91061789e55ca71634023f0bf4c64e709804c70d9062e21a124be455d650e5c2b36a35abb49ac6682d75ab54a674a727950
 Description: KDE meta-package
 
+Package: kde-meta
+Architecture: all
+Version: 0.11
+Priority: optional
+Section: metapackages
+Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Installed-Size: 14
+Depends: plasma-desktop, plasma-workspace
+Recommends: bluedevil, breeze-gtk-theme, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-freefont-otf, fonts-hack, fonts-liberation, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kde-config-gtk-style, kde-config-screenlocker, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, power-profiles-daemon, powerdevil, rtkit, systemsettings, upower, wpasupplicant, xdg-utils
+Filename: pool/other/kde-meta/trixie/kde-meta_0.11_all.deb
+Size: 2620
+MD5sum: 9f054117508359e2fed6552e6090a77a
+SHA1: bd9a37a68ad1d72d546e6793c5edeeb95ce08981
+SHA256: 9f94d1bba40bd73eaac238bbb57091c96a02d355e4688c55ec94174e1afa6687
+SHA512: 1d87bd1a8896a5b432894dcd7c847a0f554d8fc3b83121bf16145f7df0fa33a14f26d0901dcffe21f8321373f4bb01e61b6a1eb64e13431989bc5c7e449f197f
+Description: KDE meta-package
+
 Package: neovim-telescope-fzf-native
 Architecture: arm64
 Version: 0~git20260506.b25b749-1~0cccp1
