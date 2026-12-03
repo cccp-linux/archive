@@ -17,19 +17,19 @@ Description: KDE meta-package
 
 Package: kde-meta
 Architecture: all
-Version: 0.11
+Version: 0.12
 Priority: optional
 Section: metapackages
 Maintainer: Dimitry Ishenko <dimitry.ishenko@gmail.com>
 Installed-Size: 14
 Depends: plasma-desktop, plasma-workspace
-Recommends: bluedevil, breeze-gtk-theme, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-freefont-otf, fonts-hack, fonts-liberation, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kde-config-gtk-style, kde-config-screenlocker, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, power-profiles-daemon, powerdevil, rtkit, systemsettings, upower, wpasupplicant, xdg-utils
-Filename: pool/other/kde-meta/stonking/kde-meta_0.11_all.deb
-Size: 2520
-MD5sum: 540a4b9d9108d965e2f0dc589e2cb94d
-SHA1: b7d989fe94b97014960c9e1490be7282de023dca
-SHA256: e7475263871a700160674753ca46f88db26000ef1a5ea6ed7dba5475b0d46961
-SHA512: d4252c26261f878d7b1050fe555369e4c6e74a04018d8f50360e77959b0882e7d2eeb9adb0564dc62975e459185208dd02a4e2a64057eac66ab0417818cf511a
+Recommends: bluedevil, breeze-gtk-theme, cifs-utils, desktop-file-utils, dolphin, ffmpeg, ffmpegthumbs, fonts-courier-nerd, fonts-font-awesome, fonts-freefont-otf, fonts-hack, fonts-jetbrains-mono, fonts-liberation, fonts-linuxlibertine, fonts-lmodern, fonts-noto-color-emoji, fonts-open-sans, fonts-roboto, fonts-roboto-mono, fonts-roboto-slab, fonts-symbols-nerd, gwenview, kate, kde-config-gtk-style, kde-config-screenlocker, kimageformat6-plugins, kio-extras, kio-fuse, konsole, kscreen, mpv, okular, pipewire-audio, plasma-nm, plasma-pa, plasma-systemmonitor, power-profiles-daemon, powerdevil, quickjs, rtkit, systemsettings, upower, wpasupplicant, xdg-utils, yt-dlp
+Filename: pool/other/kde-meta/stonking/kde-meta_0.12_all.deb
+Size: 2614
+MD5sum: 4c1f491fd11cdf0bdb289645b7fa6d54
+SHA1: d7d641190f57a3bc5786076c7ab252d4dab3450d
+SHA256: 4c99f5c628b5d6c6e4f08730a3cb32a6e0f12203661ef7aecd1f4aaffc8f70eb
+SHA512: 40c2d64fa9d8703a4ded6017b4021b757d0dcdc7d00fbd02a0c8876e7b125d6bd8912ba39f2da1a12d19521d63f70911f1ff8a0873e2e5ee6a8a8e24563bb3f5
 Description: KDE meta-package
 
 Package: neovim-telescope-fzf-native
