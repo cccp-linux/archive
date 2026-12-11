@@ -1,0 +1,113 @@
+name: Build packages
+on: workflow_dispatch
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+env:
+  REPO: /srv/cccp-linux
+  REPO_ARCHIVE_BUCKET: cccp-linux-archive
+  REPO_DB_BUCKET: cccp-linux-db
+
+  RCLONE_CONFIG_REPO_TYPE: s3
+  RCLONE_CONFIG_REPO_PROVIDER: Cloudflare
+  RCLONE_CONFIG_REPO_ENDPOINT: ${{ secrets.REPO_ENDPOINT }}
+  RCLONE_CONFIG_REPO_ACCESS_KEY_ID: ${{ secrets.REPO_ACCESS_KEY_ID }}
+  RCLONE_CONFIG_REPO_SECRET_ACCESS_KEY: ${{ secrets.REPO_SECRET_ACCESS_KEY }}
+
+  CACHE: /srv/cccp-linux-cache
+  DB: /srv/cccp-linux-db
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Install micro-buildd
+        run: |
+          sudo wget -qO /etc/apt/keyrings/cccp-linux.asc http://archive.cccp-linux.org/key.asc
+          sudo tee /etc/apt/sources.list.d/cccp-linux.sources <<EOF
+          Types: deb
+          URIs: http://archive.cccp-linux.org
+          Suites: resolute
+          Components: main
+          Signed-By: /etc/apt/keyrings/cccp-linux.asc
+          EOF
+          sudo apt-get update
+          sudo apt-get install -y micro-buildd qemu-user-binfmt
+
+      - name: Install rclone
+        run: |
+          V=1.76.1 A=$(dpkg --print-architecture) P=rclone-v${V}-linux-${A}.deb
+          case $A in
+            amd64) H="4518e2fe43af85d241153f03e85e0fc16f52d89c07425fc500cfa23b8b59d108";;
+            arm64) H="9265560cfed1f2aad3f1db645cc807df1d635e7d0db276343f1f5d3dd94b9163";;
+          esac
+          wget -nv https://github.com/rclone/rclone/releases/download/v$V/$P
+          echo "$H  $P" | sha256sum -c
+          sudo apt-get -y install ./$P
+
+      - name: Install fuse
+        run: |
+          sudo rm -f /usr/local/bin/fusermount3 || true
+          echo "user_allow_other" | sudo tee -a /etc/fuse.conf
+          sudo apt-get -y install apparmor-utils fuse3
+          sudo aa-disable /usr/bin/fusermount3
+          sudo modprobe -v fuse
+
+      - name: Install gnupg
+        env:
+          KEY: ${{ secrets.PGP_PRIVATE_KEY }}
+        run: |
+          sudo apt-get -y install gpg
+          echo "$KEY" | gpg --batch --import
+
+      - name: Set up archive
+        run: |
+          sudo mkdir -p $REPO $CACHE/{ccache,sccache} $DB
+          sudo chown -R $USER $REPO $CACHE $DB
+
+      - name: Load cache
+        uses: actions/cache/restore@v6
+        with:
+          path: ${{ env.CACHE }}
+          key: micro-cache-${{ github.run_id }}
+          restore-keys: micro-cache-
+
+      - name: Fix permissions
+        run: sudo chmod -R a+rwX $CACHE/{ccache,sccache}
+
+      - name: Attach buckets
+        id: attach
+        run: |
+          rclone sync REPO:$REPO_DB_BUCKET $DB/
+          rclone mount --daemon --rc --allow-other --dir-cache-time 1m --vfs-cache-mode full --vfs-links \
+            REPO:$REPO_ARCHIVE_BUCKET $REPO
+          mkdir -p $REPO/{build,cache,db,incoming,logs,temp}
+          sudo mount --bind $CACHE $REPO/cache
+          sudo mount --bind $DB $REPO/db
+
+      - name: Build packages
+        env:
+          PYTHONUNBUFFERED: 1
+        run: micro-buildd -d $REPO watch --once
+
+      - name: Detach buckets
+        if: always() && steps.attach.outcome == 'success'
+        timeout-minutes: 5
+        run: |
+          sudo umount $REPO/{cache,db}
+          while rclone rc vfs/stats | grep -qE '"uploads(InProgress|Queued)": [1-9]'; do sleep 1; done
+          fusermount3 -u $REPO
+          rclone sync $DB/ REPO:$REPO_DB_BUCKET
+
+      - name: Fix permissions
+        if: always()
+        run: sudo chmod -R a+rX $CACHE/{ccache,sccache}
+
+      - name: Save cache
+        uses: actions/cache/save@v6
+        if: always()
+        with:
+          path: ${{ env.CACHE }}
+          key: micro-cache-${{ github.run_id }}
