@@ -96,10 +96,10 @@ jobs:
         if: always() && steps.attach.outcome == 'success'
         timeout-minutes: 5
         run: |
-          sudo umount $REPO/{cache,db}
-          while rclone rc vfs/stats | grep -qE '"uploads(InProgress|Queued)": [1-9]'; do sleep 1; done
-          fusermount3 -u $REPO
           rclone sync $DB/ REPO:$REPO_DB_BUCKET
+          while rclone rc vfs/stats | grep -qE '"uploads(InProgress|Queued)": [1-9]'; do sleep 1; done
+          sudo umount $REPO/{cache,db}
+          fusermount3 -u $REPO || fusermount3 -uz $REPO
 
       - name: Fix permissions
         if: always()
